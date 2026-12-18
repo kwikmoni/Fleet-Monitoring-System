@@ -11,8 +11,11 @@ const APP_CONFIG = {
     "Operations",
     "Administration",
     "HR",
-    "Executive",
-    "Finance"
+    "commercial Loans",
+    "Finance",
+    "Audit",
+    "Leagal",
+    "Commpliance"
   ]
 };
 
